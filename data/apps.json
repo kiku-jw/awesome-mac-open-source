@@ -150,12 +150,6 @@
     "description": "Voice dictation menubar app using Telnyx STT and LLM APIs"
   },
   {
-    "name": "Poirot",
-    "repo": "a7t-ai/poirot",
-    "category": "developer",
-    "description": "Companion app for browsing Claude Code sessions, reviewing diffs, and rerunning commands"
-  },
-  {
     "name": "Unshaky",
     "repo": "aahung/Unshaky",
     "category": "keyboard",
@@ -2094,6 +2088,12 @@
     "description": "Open-source desktop AI agent for files, browser, and chat-app tasks that works with your own API keys or local models"
   },
   {
+    "name": "Cra",
+    "repo": "crabrowser/cra",
+    "category": "browsers",
+    "description": "Open-source native browser on Chromium that keeps Arc's way of working, with spaces, pinned tabs, Peek, Little Windows, split view and one-step Arc sidebar import"
+  },
+  {
     "name": "Krill",
     "repo": "craftowen/krill",
     "category": "terminal",
@@ -3169,7 +3169,7 @@
   },
   {
     "name": "Beam",
-    "repo": "eyadsibai/beam-tv",
+    "repo": "eyadsibai/rimokon",
     "category": "menubar",
     "description": "Menu-bar remote for LG, Samsung and Android/Google TVs: power, volume, a D-pad and touchpad, YouTube, and casting your own videos with subtitles"
   },
@@ -6120,6 +6120,12 @@
     "description": "Animated, word-by-word captions for your videos, transcribed on the Mac with Whisper or Parakeet, with nothing uploaded"
   },
   {
+    "name": "Poirot",
+    "repo": "leonardocardoso/poirot",
+    "category": "developer",
+    "description": "Companion app for browsing Claude Code sessions, reviewing diffs, and rerunning commands"
+  },
+  {
     "name": "Irvue",
     "repo": "leonspok/Irvue-Screensaver",
     "category": "wallpapers",
@@ -7766,7 +7772,7 @@
   {
     "name": "Textida",
     "repo": "nks-hub/textida",
-    "category": "utilities",
+    "category": "editors",
     "description": "Text editor for large files, with paged loading, text and hex views, and Markdown editing with a live preview"
   },
   {
@@ -8368,6 +8374,12 @@
     "repo": "ParthJadhav/SpaceO",
     "category": "ai",
     "description": "Gives AI agents their own virtual displays to use native Mac apps while you work on your desktop"
+  },
+  {
+    "name": "Supervisor",
+    "repo": "ParthJadhav/Supervisor",
+    "category": "ai",
+    "description": "Arrange multiple Claude Code sessions on a canvas and assign each one a project folder"
   },
   {
     "name": "Verve",
@@ -11352,12 +11364,6 @@
     "description": "Lightweight menu bar per-app audio mixer and universal media key controller for web browsers and desktop players"
   },
   {
-    "name": "Cra",
-    "repo": "VictorKildahl/cra",
-    "category": "browsers",
-    "description": "Open-source native browser on Chromium that keeps Arc's way of working, with spaces, pinned tabs, Peek, Little Windows, split view and one-step Arc sidebar import"
-  },
-  {
     "name": "VLC",
     "repo": "videolan/vlc",
     "category": "video",
@@ -12406,11 +12412,5 @@
     "repo": "zzunkie/yardlet",
     "category": "ai",
     "description": "Open-source app for running Codex, Claude Code and other coding agent CLIs side by side in one window, using each agent's own sign-in and session history"
-  },
-  {
-    "name": "Supervisor",
-    "repo": "ParthJadhav/Supervisor",
-    "category": "ai",
-    "description": "Arrange multiple Claude Code sessions on a canvas and assign each one a project folder"
   }
 ]
