@@ -8364,6 +8364,12 @@
     "description": "Pure-local Swift CLI for switching Google Antigravity Desktop accounts without revoking refresh tokens or triggering macOS Keychain prompt spam, with zero network calls and transactional rollback"
   },
   {
+    "name": "SpaceO",
+    "repo": "ParthJadhav/SpaceO",
+    "category": "ai",
+    "description": "Gives AI agents their own virtual displays to use native Mac apps while you work on your desktop"
+  },
+  {
     "name": "Verve",
     "repo": "ParthJadhav/Verve",
     "category": "productivity",
