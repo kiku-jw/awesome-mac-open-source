@@ -8352,6 +8352,12 @@
     "description": "Pure-local Swift CLI for switching Google Antigravity Desktop accounts without revoking refresh tokens or triggering macOS Keychain prompt spam, with zero network calls and transactional rollback"
   },
   {
+    "name": "Verve",
+    "repo": "ParthJadhav/Verve",
+    "category": "productivity",
+    "description": "Keyboard launcher for apps, files and folders with a built-in calculator"
+  },
+  {
     "name": "PasteBar",
     "repo": "PasteBar/PasteBarApp",
     "category": "productivity",
